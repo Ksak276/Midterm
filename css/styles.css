@@ -1,0 +1,73 @@
+
+   *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.logo img{
+   width: 10%;
+}
+.aside img{
+    display: flex;
+    justify-content: center;
+}
+nav{
+    background-color: #fff9d5;
+}
+nav ul{
+    text-align: center;
+}
+nav ul li{
+    display: inline-block;
+    width: 150px;
+    border: 2px solid #ffb949;
+    line-height: 3em;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-variant: small-caps;
+    font-size:x-large;
+}
+a{
+    color: rgb(54, 54, 54);
+    text-decoration: none;
+    display: block;
+}
+main{
+    border: 4px outset #f6ac01;
+}
+.container{
+    Border: 4px outset #f6ac01;
+        background-color: #fdeebb;
+        text-align: center;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}    
+h2{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+.videocontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.portrait{
+    display: flex;
+    align-items: center;
+    gap: 20 px;
+    width: 50%;
+    img{
+        max-width: 200px;
+        height: auto;
+    }
+}
+div.footnotes{
+    clear: both;
+    border: 5px outset #f6ac01;
+    background-color: #fdeebb;
+    text-align: center;
+}
